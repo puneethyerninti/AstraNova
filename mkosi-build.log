@@ -1,0 +1,3 @@
+‣ Building default image
+‣ Could not find 'ukify' which is required to build bootable images.
+‣ (Use ToolsTree=default to download most required tools including ukify automatically or use Bootable=no to create a non-bootable image which doesn't require ukify)

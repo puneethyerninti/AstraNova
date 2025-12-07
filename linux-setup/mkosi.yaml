@@ -1,0 +1,40 @@
+# mkosi recipe for assembling a runnable AstraNova rootfs.
+[Distribution]
+Distribution=ubuntu
+Release=24.04
+Architecture=amd64
+
+[Output]
+OutputDirectory=mkosi.output
+Format=tar
+Image=astranova
+Bootable=no
+BootableSystemd=false
+
+[Bootloader]
+Enabled=no
+
+[Packages]
+Packages=
+    libqt6qml6
+    libqt6quick6
+    libqt6quickcontrols2-6
+    libqt6gui6
+    libsdl2-2.0-0
+    libgcc-s1
+    libstdc++6
+    ca-certificates
+
+[Files]
+Files=
+    build/src/launcher/astranova:/usr/bin/astranova
+    linux-setup/systemd/astranova.service:/lib/systemd/system/astranova.service
+
+[PostInstallationScript]
+Script=<<'EOF'
+#!/usr/bin/env bash
+set -euxo pipefail
+systemctl enable astranova.service || true
+EOF
+# applied-by-copilot-fix-mkosi-boot
+

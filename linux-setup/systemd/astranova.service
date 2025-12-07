@@ -1,0 +1,16 @@
+# Template systemd user service to auto-start the launcher for astranova.
+[Unit]
+Description=AstraNova Launcher
+After=graphical-session.target
+Wants=graphical-session.target
+
+[Service]
+Type=simple
+User=astranova
+Environment=DISPLAY=:0
+ExecStart=/usr/bin/astranova
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

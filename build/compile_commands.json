@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/puneeth/AstraNova/build/src/launcher",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -I/home/puneeth/AstraNova/build/src/launcher/astranova_autogen/include -I/home/puneeth/AstraNova/src/launcher -I/home/puneeth/AstraNova/src/sdl_input -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtQuick -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtQml -isystem /usr/include/x86_64-linux-gnu/qt6/QtQmlIntegration -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -isystem /usr/include/x86_64-linux-gnu/qt6/QtQmlModels -isystem /usr/include/x86_64-linux-gnu/qt6/QtOpenGL -isystem /usr/include/x86_64-linux-gnu/qt6/QtQuickControls2 -isystem /usr/include/SDL2 -std=gnu++17 -fPIE -fPIC -o CMakeFiles/astranova.dir/astranova_autogen/mocs_compilation.cpp.o -c /home/puneeth/AstraNova/build/src/launcher/astranova_autogen/mocs_compilation.cpp",
+  "file": "/home/puneeth/AstraNova/build/src/launcher/astranova_autogen/mocs_compilation.cpp",
+  "output": "src/launcher/CMakeFiles/astranova.dir/astranova_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/puneeth/AstraNova/build/src/launcher",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -I/home/puneeth/AstraNova/build/src/launcher/astranova_autogen/include -I/home/puneeth/AstraNova/src/launcher -I/home/puneeth/AstraNova/src/sdl_input -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtQuick -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtQml -isystem /usr/include/x86_64-linux-gnu/qt6/QtQmlIntegration -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -isystem /usr/include/x86_64-linux-gnu/qt6/QtQmlModels -isystem /usr/include/x86_64-linux-gnu/qt6/QtOpenGL -isystem /usr/include/x86_64-linux-gnu/qt6/QtQuickControls2 -isystem /usr/include/SDL2 -std=gnu++17 -fPIE -fPIC -o CMakeFiles/astranova.dir/main.cpp.o -c /home/puneeth/AstraNova/src/launcher/main.cpp",
+  "file": "/home/puneeth/AstraNova/src/launcher/main.cpp",
+  "output": "src/launcher/CMakeFiles/astranova.dir/main.cpp.o"
+},
+{
+  "directory": "/home/puneeth/AstraNova/build/src/launcher",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -I/home/puneeth/AstraNova/build/src/launcher/astranova_autogen/include -I/home/puneeth/AstraNova/src/launcher -I/home/puneeth/AstraNova/src/sdl_input -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtQuick -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtQml -isystem /usr/include/x86_64-linux-gnu/qt6/QtQmlIntegration -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -isystem /usr/include/x86_64-linux-gnu/qt6/QtQmlModels -isystem /usr/include/x86_64-linux-gnu/qt6/QtOpenGL -isystem /usr/include/x86_64-linux-gnu/qt6/QtQuickControls2 -isystem /usr/include/SDL2 -std=gnu++17 -fPIE -fPIC -o CMakeFiles/astranova.dir/App.cpp.o -c /home/puneeth/AstraNova/src/launcher/App.cpp",
+  "file": "/home/puneeth/AstraNova/src/launcher/App.cpp",
+  "output": "src/launcher/CMakeFiles/astranova.dir/App.cpp.o"
+},
+{
+  "directory": "/home/puneeth/AstraNova/build/src/launcher",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -I/home/puneeth/AstraNova/build/src/launcher/astranova_autogen/include -I/home/puneeth/AstraNova/src/launcher -I/home/puneeth/AstraNova/src/sdl_input -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtQuick -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtQml -isystem /usr/include/x86_64-linux-gnu/qt6/QtQmlIntegration -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -isystem /usr/include/x86_64-linux-gnu/qt6/QtQmlModels -isystem /usr/include/x86_64-linux-gnu/qt6/QtOpenGL -isystem /usr/include/x86_64-linux-gnu/qt6/QtQuickControls2 -isystem /usr/include/SDL2 -std=gnu++17 -fPIE -fPIC -o CMakeFiles/astranova.dir/__/sdl_input/SDLController.cpp.o -c /home/puneeth/AstraNova/src/sdl_input/SDLController.cpp",
+  "file": "/home/puneeth/AstraNova/src/sdl_input/SDLController.cpp",
+  "output": "src/launcher/CMakeFiles/astranova.dir/__/sdl_input/SDLController.cpp.o"
+},
+{
+  "directory": "/home/puneeth/AstraNova/build/src/launcher",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -I/home/puneeth/AstraNova/build/src/launcher/astranova_autogen/include -I/home/puneeth/AstraNova/src/launcher -I/home/puneeth/AstraNova/src/sdl_input -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtQuick -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtQml -isystem /usr/include/x86_64-linux-gnu/qt6/QtQmlIntegration -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -isystem /usr/include/x86_64-linux-gnu/qt6/QtQmlModels -isystem /usr/include/x86_64-linux-gnu/qt6/QtOpenGL -isystem /usr/include/x86_64-linux-gnu/qt6/QtQuickControls2 -isystem /usr/include/SDL2 -std=gnu++17 -fPIE -fPIC -o CMakeFiles/astranova.dir/qrc_qml.cpp.o -c /home/puneeth/AstraNova/build/src/launcher/qrc_qml.cpp",
+  "file": "/home/puneeth/AstraNova/build/src/launcher/qrc_qml.cpp",
+  "output": "src/launcher/CMakeFiles/astranova.dir/qrc_qml.cpp.o"
+}
+]

@@ -1,0 +1,15 @@
+/home/puneeth/AstraNova/build/CMakeFiles/edit_cache.dir
+/home/puneeth/AstraNova/build/CMakeFiles/rebuild_cache.dir
+/home/puneeth/AstraNova/build/CMakeFiles/list_install_components.dir
+/home/puneeth/AstraNova/build/CMakeFiles/install.dir
+/home/puneeth/AstraNova/build/CMakeFiles/install/local.dir
+/home/puneeth/AstraNova/build/CMakeFiles/install/strip.dir
+/home/puneeth/AstraNova/build/src/launcher/CMakeFiles/astranova.dir
+/home/puneeth/AstraNova/build/src/launcher/CMakeFiles/edit_cache.dir
+/home/puneeth/AstraNova/build/src/launcher/CMakeFiles/rebuild_cache.dir
+/home/puneeth/AstraNova/build/src/launcher/CMakeFiles/list_install_components.dir
+/home/puneeth/AstraNova/build/src/launcher/CMakeFiles/install.dir
+/home/puneeth/AstraNova/build/src/launcher/CMakeFiles/install/local.dir
+/home/puneeth/AstraNova/build/src/launcher/CMakeFiles/install/strip.dir
+/home/puneeth/AstraNova/build/src/launcher/CMakeFiles/astranova_autogen_timestamp_deps.dir
+/home/puneeth/AstraNova/build/src/launcher/CMakeFiles/astranova_autogen.dir

@@ -1,0 +1,10 @@
+<!-- Qt resource collection bundling AstraNova QML and assets. -->
+<RCC>
+    <qresource prefix="/AstraNova">
+        <file alias="Main.qml">src/qml/Main.qml</file>
+        <file alias="HomePage.qml">src/qml/HomePage.qml</file>
+        <file alias="GameTile.qml">src/qml/GameTile.qml</file>
+        <file alias="Settings.qml">src/qml/Settings.qml</file>
+        <file alias="assets/icons/game_placeholder.png">assets/icons/game_placeholder.png</file>
+    </qresource>
+</RCC>
