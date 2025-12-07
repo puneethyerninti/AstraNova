@@ -1,5 +1,0 @@
-# Hashes of file build rules.
-43d77843ce3b43d778bbc2df2a53175e src/launcher/CMakeFiles/astranova_autogen
-43d77843ce3b43d778bbc2df2a53175e src/launcher/CMakeFiles/astranova_autogen_timestamp_deps
-17e9d7fbddc473d2982878bc6445c8e8 src/launcher/astranova_autogen/timestamp
-97416f02384113077664f6fad0269cfa src/launcher/qrc_qml.cpp

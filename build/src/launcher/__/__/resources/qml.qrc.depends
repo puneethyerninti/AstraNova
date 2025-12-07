@@ -4,6 +4,8 @@
         <file alias="Main.qml">src/qml/Main.qml</file>
         <file alias="HomePage.qml">src/qml/HomePage.qml</file>
         <file alias="GameTile.qml">src/qml/GameTile.qml</file>
+        <file alias="FocusManager.qml">src/qml/FocusManager.qml</file>
+        <file alias="FocusVisual.qml">src/qml/FocusVisual.qml</file>
         <file alias="Settings.qml">src/qml/Settings.qml</file>
         <file alias="assets/icons/game_placeholder.png">assets/icons/game_placeholder.png</file>
     </qresource>

@@ -1,6 +1,7 @@
 // Shared glow/shadow accent for focused tiles (related: GameTile.qml, FocusManager.qml).
 import QtQuick 2.15
-import Qt5Compat.GraphicalEffects 1.15
+import Qt5Compat.GraphicalEffects
+
 
 Item {
     id: root

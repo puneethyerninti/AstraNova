@@ -1,0 +1,13 @@
+# ninja log v5
+2	764	1765104983339390138	src/launcher/astranova_autogen/timestamp	95367bcd8488714a
+2	764	1765104983339390138	src/launcher/astranova_autogen/mocs_compilation.cpp	95367bcd8488714a
+2	764	1765104983339390138	/home/puneeth/AstraNova/build/src/launcher/astranova_autogen/timestamp	95367bcd8488714a
+2	764	1765104983339390138	/home/puneeth/AstraNova/build/src/launcher/astranova_autogen/mocs_compilation.cpp	95367bcd8488714a
+765	789	1765104983372841713	src/launcher/qrc_qml.cpp	57045622a6dd8156
+765	789	1765104983372841713	/home/puneeth/AstraNova/build/src/launcher/qrc_qml.cpp	57045622a6dd8156
+791	864	1765104983450895385	src/launcher/CMakeFiles/astranova.dir/qrc_qml.cpp.o	a4aeb43d304f3e72
+790	2901	1765104985484007725	src/launcher/CMakeFiles/astranova.dir/App.cpp.o	eaa114f77fb696aa
+789	2996	1765104985580645607	src/launcher/CMakeFiles/astranova.dir/astranova_autogen/mocs_compilation.cpp.o	978e51d9f193d269
+791	3173	1765104985759054002	src/launcher/CMakeFiles/astranova.dir/__/sdl_input/SDLController.cpp.o	3a62aa912a745e6f
+790	3423	1765104986004365547	src/launcher/CMakeFiles/astranova.dir/main.cpp.o	99318e4c1dd43b34
+3423	4563	1765104987145435909	src/launcher/astranova	fa9fd83d19b7833d

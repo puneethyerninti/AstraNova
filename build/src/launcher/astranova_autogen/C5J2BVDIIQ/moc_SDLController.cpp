@@ -26,7 +26,7 @@ QT_WARNING_PUSH
 QT_WARNING_DISABLE_DEPRECATED
 namespace {
 struct qt_meta_stringdata_SDLController_t {
-    uint offsetsAndSizes[18];
+    uint offsetsAndSizes[22];
     char stringdata0[14];
     char stringdata1[14];
     char stringdata2[1];
@@ -34,8 +34,10 @@ struct qt_meta_stringdata_SDLController_t {
     char stringdata4[10];
     char stringdata5[5];
     char stringdata6[6];
-    char stringdata7[6];
-    char stringdata8[5];
+    char stringdata7[12];
+    char stringdata8[10];
+    char stringdata9[6];
+    char stringdata10[5];
 };
 #define QT_MOC_LITERAL(ofs, len) \
     uint(sizeof(qt_meta_stringdata_SDLController_t::offsetsAndSizes) + ofs), len 
@@ -48,8 +50,10 @@ Q_CONSTINIT static const qt_meta_stringdata_SDLController_t qt_meta_stringdata_S
         QT_MOC_LITERAL(36, 9),  // "axisMoved"
         QT_MOC_LITERAL(46, 4),  // "axis"
         QT_MOC_LITERAL(51, 5),  // "value"
-        QT_MOC_LITERAL(57, 5),  // "start"
-        QT_MOC_LITERAL(63, 4)   // "stop"
+        QT_MOC_LITERAL(57, 11),  // "dpadPressed"
+        QT_MOC_LITERAL(69, 9),  // "direction"
+        QT_MOC_LITERAL(79, 5),  // "start"
+        QT_MOC_LITERAL(85, 4)   // "stop"
     },
     "SDLController",
     "buttonPressed",
@@ -58,6 +62,8 @@ Q_CONSTINIT static const qt_meta_stringdata_SDLController_t qt_meta_stringdata_S
     "axisMoved",
     "axis",
     "value",
+    "dpadPressed",
+    "direction",
     "start",
     "stop"
 };
@@ -70,24 +76,26 @@ Q_CONSTINIT static const uint qt_meta_data_SDLController[] = {
       10,       // revision
        0,       // classname
        0,    0, // classinfo
-       4,   14, // methods
+       5,   14, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
        0,       // flags
-       2,       // signalCount
+       3,       // signalCount
 
  // signals: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    1,   38,    2, 0x06,    1 /* Public */,
-       4,    2,   41,    2, 0x06,    3 /* Public */,
+       1,    1,   44,    2, 0x06,    1 /* Public */,
+       4,    2,   47,    2, 0x06,    3 /* Public */,
+       7,    1,   52,    2, 0x06,    6 /* Public */,
 
  // methods: name, argc, parameters, tag, flags, initial metatype offsets
-       7,    0,   46,    2, 0x02,    6 /* Public */,
-       8,    0,   47,    2, 0x02,    7 /* Public */,
+       9,    0,   55,    2, 0x02,    8 /* Public */,
+      10,    0,   56,    2, 0x02,    9 /* Public */,
 
  // signals: parameters
     QMetaType::Void, QMetaType::QString,    3,
     QMetaType::Void, QMetaType::QString, QMetaType::Double,    5,    6,
+    QMetaType::Void, QMetaType::QString,    8,
 
  // methods: parameters
     QMetaType::Void,
@@ -112,6 +120,9 @@ Q_CONSTINIT const QMetaObject SDLController::staticMetaObject = { {
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
         QtPrivate::TypeAndForceComplete<const QString &, std::false_type>,
         QtPrivate::TypeAndForceComplete<double, std::false_type>,
+        // method 'dpadPressed'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>,
         // method 'start'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
         // method 'stop'
@@ -128,8 +139,9 @@ void SDLController::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _i
         switch (_id) {
         case 0: _t->buttonPressed((*reinterpret_cast< std::add_pointer_t<QString>>(_a[1]))); break;
         case 1: _t->axisMoved((*reinterpret_cast< std::add_pointer_t<QString>>(_a[1])),(*reinterpret_cast< std::add_pointer_t<double>>(_a[2]))); break;
-        case 2: _t->start(); break;
-        case 3: _t->stop(); break;
+        case 2: _t->dpadPressed((*reinterpret_cast< std::add_pointer_t<QString>>(_a[1]))); break;
+        case 3: _t->start(); break;
+        case 4: _t->stop(); break;
         default: ;
         }
     } else if (_c == QMetaObject::IndexOfMethod) {
@@ -145,6 +157,13 @@ void SDLController::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _i
             using _t = void (SDLController::*)(const QString & , double );
             if (_t _q_method = &SDLController::axisMoved; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
                 *result = 1;
+                return;
+            }
+        }
+        {
+            using _t = void (SDLController::*)(const QString & );
+            if (_t _q_method = &SDLController::dpadPressed; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
+                *result = 2;
                 return;
             }
         }
@@ -170,13 +189,13 @@ int SDLController::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 4)
+        if (_id < 5)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 4;
+        _id -= 5;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 4)
+        if (_id < 5)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 4;
+        _id -= 5;
     }
     return _id;
 }
@@ -193,6 +212,13 @@ void SDLController::axisMoved(const QString & _t1, double _t2)
 {
     void *_a[] = { nullptr, const_cast<void*>(reinterpret_cast<const void*>(std::addressof(_t1))), const_cast<void*>(reinterpret_cast<const void*>(std::addressof(_t2))) };
     QMetaObject::activate(this, &staticMetaObject, 1, _a);
+}
+
+// SIGNAL 2
+void SDLController::dpadPressed(const QString & _t1)
+{
+    void *_a[] = { nullptr, const_cast<void*>(reinterpret_cast<const void*>(std::addressof(_t1))) };
+    QMetaObject::activate(this, &staticMetaObject, 2, _a);
 }
 QT_WARNING_POP
 QT_END_MOC_NAMESPACE

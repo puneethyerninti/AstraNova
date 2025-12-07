@@ -1,4 +1,4 @@
-// Launcher landing grid with placeholder titles.
+// Launcher landing grid wired into the shared focus system (related: Main.qml, FocusManager.qml).
 import QtQuick 2.15
 import QtQuick.Controls 2.15
 import QtQuick.Layouts 1.15
@@ -6,8 +6,12 @@ import QtQuick.Layouts 1.15
 Item {
     id: root
     property alias currentIndex: grid.currentIndex
+    property var focusManager: null
+    readonly property int itemCount: gameModel.count
+    property int columns: Math.max(1, Math.floor(width / grid.cellWidth))
 
     signal requestLaunch()
+    signal metricsChanged(int count, int columns)
 
     ListModel {
         id: gameModel
@@ -41,22 +45,44 @@ Item {
             title: model.title
             subtitle: model.subtitle
             selected: GridView.isCurrentItem
-            onTileActivated: App.launchGame("/usr/bin/xdg-open")
+            focused: root.focusManager && root.focusManager.getCurrentSection() === "grid" && root.focusManager.getCurrentIndex() === index
+            onActivated: root.activateIndex(index)
+        }
+
+        onCurrentIndexChanged: {
+            if (!root.focusManager)
+                return
+            if (root.focusManager.getCurrentSection() === "grid" && root.focusManager.getCurrentIndex() !== grid.currentIndex) {
+                root.focusManager.setFocus("grid", grid.currentIndex)
+            }
+        }
+    }
+
+    function setFocusedIndex(idx) {
+        grid.currentIndex = Math.max(0, Math.min(gameModel.count - 1, idx))
+    }
+
+    function activateIndex(idx) {
+        const bounded = Math.max(0, Math.min(gameModel.count - 1, idx))
+        grid.currentIndex = bounded
+        if (grid.currentItem && grid.currentItem.activate) {
+            grid.currentItem.activate()
+        } else {
+            App.launchGame("/usr/bin/xdg-open")
         }
     }
 
     function moveFocus(dx, dy) {
-        const columns = Math.max(1, Math.floor(width / grid.cellWidth));
-        let nextIndex = grid.currentIndex + dx + (dy * columns);
-        nextIndex = Math.max(0, Math.min(gameModel.count - 1, nextIndex));
-        grid.currentIndex = nextIndex;
+        const cols = columns
+        let nextIndex = grid.currentIndex + dx + (dy * cols)
+        nextIndex = Math.max(0, Math.min(gameModel.count - 1, nextIndex))
+        grid.currentIndex = nextIndex
     }
 
     function activateCurrent() {
-        if (grid.currentItem && grid.currentItem.activate) {
-            grid.currentItem.activate();
-        } else {
-            App.launchGame("/usr/bin/xdg-open");
-        }
+        activateIndex(grid.currentIndex)
     }
+
+    Component.onCompleted: metricsChanged(gameModel.count, columns)
+    onColumnsChanged: metricsChanged(gameModel.count, columns)
 }

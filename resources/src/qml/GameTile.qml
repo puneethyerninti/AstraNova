@@ -1,25 +1,36 @@
-// Reusable visual for a launcher tile with thumbnail + caption.
+// Game grid entry with richer focus visuals and activation hooks (related: FocusVisual.qml, FocusManager.qml).
 import QtQuick 2.15
 import QtQuick.Controls 2.15
+import "."
 
-Item {
+FocusScope {
     id: root
     width: 220
     height: 160
+    focus: focused
 
     property alias title: titleLabel.text
     property alias subtitle: subtitleLabel.text
     property bool selected: false
+    property bool focused: false
 
+    signal activated()
     signal tileActivated()
+
+    onActivated: tileActivated()
 
     Rectangle {
         id: card
         anchors.fill: parent
         radius: 12
         color: root.selected ? Qt.rgba(0.2, 0.5, 0.9, 0.9) : Qt.rgba(0.15, 0.18, 0.24, 0.9)
-        border.color: root.selected ? "#80D8FF" : "#202633"
+        border.color: root.focused ? "#7BC6FF" : "#202633"
         border.width: 2
+        scale: root.focused ? 1.06 : 1.0
+
+        Behavior on scale {
+            NumberAnimation { duration: 120; easing.type: Easing.OutQuad }
+        }
 
         Column {
             anchors.fill: parent
@@ -52,16 +63,29 @@ Item {
             }
         }
 
+        FocusVisual {
+            anchors.fill: parent
+            visible: root.focused
+        }
+
         MouseArea {
             anchors.fill: parent
             hoverEnabled: true
-            onClicked: root.tileActivated()
-            onEntered: card.scale = 1.02
-            onExited: card.scale = 1.0
+            onClicked: root.activated()
+            onEntered: root.forceActiveFocus()
+        }
+    }
+
+    Keys.onPressed: {
+        if (event.isAutoRepeat)
+            return
+        if (event.key === Qt.Key_Return || event.key === Qt.Key_Enter || event.key === Qt.Key_Space) {
+            root.activated()
+            event.accepted = true
         }
     }
 
     function activate() {
-        tileActivated()
+        activated()
     }
 }
